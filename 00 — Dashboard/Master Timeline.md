@@ -25,6 +25,8 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 | 2023-07/08 | [[Discovery of the Arcane Spaces]] |
 | --- | --- |
 | 2023-08-20 | [[The Arcane Jurisdiction Debate]] → Reform I |
+| 2023-09 | [[The First Expedition]] (Grimm stays behind) *(proposed)* |
+| 2023-11 | [[The Sanctuary in the Hollows]] (Styx) *(proposed)* |
 
 ## Wave 02 — [[Wave 02 - The Material Expansion|The Material Expansion]] (2023-09-17)
 | 2023-09/10 | [[The Reconstruction of Toasters]] |
@@ -63,7 +65,7 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 | 2024-10-06 | [[The Dominion Accusations]] |
 | --- | --- |
 | 2024-10-13 | [[The Destruction of the Supply Network]] |
-| 2024-10-20 | [[The Disappearance of Lyra]] |
+| 2024-10-20 | [[The Disappearance of Lyra]] (and possibly [[The Veiled Accord]]) |
 | 2024-10/11 | [[The Economic Fallout]] |
 
 ## The Toasters Civil War
@@ -75,6 +77,16 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 ## The Age of Isolation
 | 2025-01 | [[The Scattered Members]] |
 | --- | --- |
+| 2025-01 | [[Two Nations Beneath]] *(proposed)* |
+
+## [[The Seam War]] (proposed dates)
+| 2025-02 | [[The Gloam Seam (Event)\|The Gloam Seam]] |
+| --- | --- |
+| 2025-04 | [[The Nesting Grounds Raid]] |
+| 2025-04 | [[The Declaration at Crown Gate]] |
+| 2025-06 | [[The Siege of the Mourning Gates]] |
+| 2025-07 | [[The Forsaken Night]] |
+| 2025-09 | [[The Treaty of the Seam]] |
 
 ## Foundation of Alta
 | TBD | [[Lyra's Discovery]] |

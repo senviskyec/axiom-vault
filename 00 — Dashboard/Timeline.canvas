@@ -452,6 +452,61 @@
    "y": 440,
    "width": 260,
    "height": 80
+  },
+  {
+   "id": "gsw",
+   "type": "group",
+   "label": "The Seam War",
+   "x": 4060,
+   "y": -20,
+   "width": 300,
+   "height": 580,
+   "color": "2"
+  },
+  {
+   "id": "sw0",
+   "type": "file",
+   "file": "02 — History/The Seam War/The Gloam Seam (Event).md",
+   "x": 4080,
+   "y": 40,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "sw1",
+   "type": "file",
+   "file": "02 — History/The Seam War/The Nesting Grounds Raid.md",
+   "x": 4080,
+   "y": 140,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "sw2",
+   "type": "file",
+   "file": "02 — History/The Seam War/The Declaration at Crown Gate.md",
+   "x": 4080,
+   "y": 240,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "sw3",
+   "type": "file",
+   "file": "02 — History/The Seam War/The Siege of the Mourning Gates.md",
+   "x": 4080,
+   "y": 340,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "sw4",
+   "type": "file",
+   "file": "02 — History/The Seam War/The Forsaken Night.md",
+   "x": 4080,
+   "y": 440,
+   "width": 260,
+   "height": 80
   }
  ],
  "edges": [
@@ -704,6 +759,34 @@
    "id": "t11_4",
    "fromNode": "n11_3",
    "toNode": "n11_4",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "swe1",
+   "fromNode": "sw0",
+   "toNode": "sw1",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "swe2",
+   "fromNode": "sw1",
+   "toNode": "sw2",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "swe3",
+   "fromNode": "sw2",
+   "toNode": "sw3",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "swe4",
+   "fromNode": "sw3",
+   "toNode": "sw4",
    "fromSide": "bottom",
    "toSide": "top"
   }

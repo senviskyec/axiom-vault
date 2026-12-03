@@ -27,6 +27,9 @@ Rare organisms, biological research, industrial ranching, excavation, and potent
 - **Renewable stone:** Primordial Stone (cooling primal magma / washing?); Flood Basalt (spout lava on cobblestone? freeze magma?)
 - **Key recipe:** Tectonic Shards around a Void Worm Eye
 
+## Inhabitants
+Home of **[[The Amber Crown]]**, led by [[Grimm]], with its capital at [[Amberseat]]. The Crown regulates extraction; the Nesting Grounds and major Ambersol formations are protected. Linked to the Forlorn Hollows by [[The Gloam Seam]].
+
 ## Notes
 Create's limestone clashes with Alex's Caves limestone. AC limestone has been renamed **Archaic Limestone**, and Create limestone can be sanded into it.
 

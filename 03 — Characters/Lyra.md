@@ -28,7 +28,8 @@ An eccentric **maned white fox**, gorgeous and completely unbothered. An enginee
 - [[Lyra's Arrival]] after the Fifth Alteration. First to commercialize Create at industrial scale ([[World Alteration II - The Mechanical Awakening]]).
 - One of the first to run [[The Backgrounds]] at scale after [[Wave 06 - The Extraction Anomaly|Wave 06]]. When Reform IV made much of her haul illegal, she kept moving it anyway: [[The Liminal Cartel]], run from the [[Northern Island Compound]].
 - Signed the [[Toasters–Lyra Resource Agreement]].
-- After Delevan destroyed her tunnels, [[The Disappearance of Lyra|disappeared]] without retaliating, as though she'd been looking for a way out.
+- After Delevan destroyed her tunnels, [[The Disappearance of Lyra|disappeared]] without retaliating, as though she'd been looking for a way out, possibly by way of the Forlorn Hollows and a deal with [[Styx]] ([[The Veiled Accord]]).
+- Supplied the Umbral Synod with Create machinery during [[The Seam War]], which held the Mourning Gates and cost her Grimm's trust.
 - Built an industrial district over the [[Candy Cavity]] 10,000+ blocks from spawn and was the first to extract Arcane resources ([[Lyra's Discovery]]).
 - [[The Founding of Alta|Founded Alta]] (13 districts) and handled planning and infrastructure.
 - Declined to join Unity, then ended [[The Toasters–Alta War]] with a single missile.
@@ -39,6 +40,8 @@ An eccentric **maned white fox**, gorgeous and completely unbothered. An enginee
 - [[Loona]]: partner. They fall in love after Loona chooses to stay in Alta.
 - [[Varian]]: rival.
 - [[Cyn]]: industrial associate.
+- [[Styx]]: treaty partner ([[The Veiled Accord]]).
+- [[Grimm]]: distrusts her for arming the Synod in [[The Seam War]].
 - [[Spectra]]: blackmailer and adversary (see lore books).
 - [[Willow]]: see [[A Matter of Reputation]].
 

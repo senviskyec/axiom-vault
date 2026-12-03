@@ -30,8 +30,8 @@ The Axiom SMP (originally the *Arcane SMP*) is a collaborative modded Minecraft 
 | --- | --- |
 | 01 Universe | [[The Simulation]] · [[The Command Block]] · [[Crest System]] · [[Players and NPCs]] |
 | 02 History | [[Master Timeline]] · eras as folders |
-| 03 Characters | [[Lyra]] · [[Varian]] · [[Zero]] · [[Cyn]] · [[Storm]] · [[Spectra]] · [[Delevan]] · [[Loona]] · [[Summer]] · [[Fusion]] · [[Unplaced Characters]] |
-| 04 Nations | [[Unity]] · [[Toasters]] · [[New Toasters]] · [[Dominion]] · [[Alta]] · [[The Liminal Cartel]] · [[Political Philosophies]] |
+| 03 Characters | [[Lyra]] · [[Varian]] · [[Zero]] · [[Cyn]] · [[Storm]] · [[Spectra]] · [[Delevan]] · [[Loona]] · [[Summer]] · [[Fusion]] · [[Styx]] · [[Grimm]] · [[Unplaced Characters]] |
+| 04 Nations | [[Unity]] · [[Toasters]] · [[New Toasters]] · [[Dominion]] · [[Alta]] · [[The Liminal Cartel]] · [[The Amber Crown]] · [[The Umbral Synod]] · [[Political Philosophies]] |
 | 05 Law | [[The Unity Charter]] · [[Reforms]] · [[Legislative Registry]] · [[Legislative Hierarchy]] · [[Treaties]] · [[Alta Legal Code]] |
 | 06 Science | [[Arcane Spaces]] · [[Mechanical Engineering]] · [[Aeronautics]] · [[The Backgrounds]] · [[Nuclear Technology]] · [[Magic]] · [[Hexcore]] |
 | 07 Economy | [[Monetary History]] · [[Currency Denominations]] · [[Economic Regulations]] · [[Freight Networks]] · [[Jobs and Careers]] · [[University of Alta]] |

@@ -27,3 +27,6 @@ Magic is discovered as a way to directly change the physical properties of the w
 
 ## Associated Story Arcs
 - *Not yet written; see [[Future Arcs]].*
+
+## Story hook
+A turning point for [[Styx]] and [[The Umbral Synod]]: magic becomes something anyone on the surface can study, which may challenge everything Styx thinks she knows about the Presence Beneath.

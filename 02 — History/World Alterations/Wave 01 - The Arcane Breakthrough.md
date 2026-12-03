@@ -29,3 +29,5 @@ Six anomalous subterranean environments and previously unknown forms of life are
 ## Associated Story Arcs
 - [[Discovery of the Arcane Spaces]]
 - [[The Arcane Jurisdiction Debate]]
+- [[The First Expedition]]
+- [[The Sanctuary in the Hollows]]

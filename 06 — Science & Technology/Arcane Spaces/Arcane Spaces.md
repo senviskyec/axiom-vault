@@ -22,6 +22,9 @@ They are the foundation of [[Alta]]'s wealth, technology and political power, an
 | [[Forlorn Hollows]] | Archaeology, soul energy | Guano Block |
 | [[Candy Cavity]] | Food and chemical production. **Alta sits on it** | Chocolate |
 
+## Civilizations beneath
+Two of the six spaces are home to independent nations that grew up outside surface politics: **[[The Amber Crown]]** in the Primordial Caves and **[[The Umbral Synod]]** in the Forlorn Hollows. They fought [[The Seam War]] in 2025. Both reject Unity's claim under [[Reform I - Arcane Jurisdiction]].
+
 ## Unconfirmed Arcane Spaces (12)
 The Alta doc lists 18 spaces in total. Server Lore recognizes only six, so the other twelve are filed as **undiscovered / rumored**, ready to be "found" in later waves or arcs:
 

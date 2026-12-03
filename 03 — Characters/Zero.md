@@ -30,5 +30,9 @@ Engineer and experimenter. One of Toasters' founders and later Alta's **building
 - Old draft: lived in a small lab thousands of blocks away beside the **Toxic Cave**, with a secret elevator, and researched it for years. See [[Scrapped Canon]].
 - Alta doc: co-founder of [[WyrmTech Industries]] who "does underground and illegal experiments".
 
+## Relationships
+- [[Styx]]: legacy WyrmTech collaborator; possible technical link to the Umbral Synod.
+- [[Grimm]]: potential engineering partner for the Amber Crown.
+
 ## Canonical Deaths
 None assigned.

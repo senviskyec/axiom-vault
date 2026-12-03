@@ -35,9 +35,13 @@ Decisions still open across both documents. Check them off as you settle them.
 | Currency | Diamonds → Numismatics | $ / Spurs | Numismatics with Spur denominations; $ is the OOC equivalent |
 | Alta government | "Storm drafted policy"; small leadership group | Archon-Democracy, Chancellor, Assembly, High Council | Archon-Democracy under Storm's Accord |
 | Spectra | Unity legislator, New Toasters co-founder | Powerful figure in Alta's government | Open: needs a reason to be in Alta's politics |
-| Wwyrim, Styx, Grimm, Alita, Zyte, Tipp, Khan, Widow | absent | WyrmTech roster | [[Unplaced Characters]] |
+| Wwyrim, Alita, Zyte, Tipp, Khan, Widow | absent | WyrmTech roster | [[Unplaced Characters]] (Styx and Grimm now placed) |
 
 ## Other questions
+- [ ] **Seam War details.** The war is canon; its name, dates (Feb–Sep 2025), cause and battles are proposals. ([[The Seam War]])
+- [ ] **Seam War casualties.** Did Styx, Grimm or anyone else lose a canonical life? ([[Crest System]])
+- [ ] **Veiled Accord timing.** Made during Lyra's disappearance (Oct 2024), or later? ([[The Veiled Accord]])
+- [ ] **Styx and WyrmTech.** Keep the legacy link to Wwyrim and Zero? ([[Styx]])
 - [ ] Does assimilation into the Imperfect Trees count as a canonical death? ([[Loona]])
 - [ ] Who is Alta's first High Chancellor? ([[Government of Alta]])
 - [ ] Does Alta allow trade halls or the Conversion Crucible? ([[Alta Legal Code]])

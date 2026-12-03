@@ -12,6 +12,9 @@ type: index
 | [[Alta]] | 2025 | Active | **Independent** |
 | [[New Toasters]] | 2025 | Active | Member |
 
+| [[Amberseat]] ([[The Amber Crown]]) | 2023 / 2025-01 | Active | **Independent** |
+| [[Gloamspire]] ([[The Umbral Synod]]) | 2023 / 2025-01 | Active | **Independent** |
+
 Registry: [[Nations.base]]
 
 ## Satellite towns (Alta doc drafts)

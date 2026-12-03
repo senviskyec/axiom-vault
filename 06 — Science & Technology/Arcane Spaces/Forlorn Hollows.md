@@ -27,8 +27,11 @@ Archaeology, artifact recovery, abandoned ruins, and research into whatever exis
 - **Renewable stone:** Guano Block / Guanostone (haunt a bone block?)
 - **Key recipe:** Pure Darkness and Vesper Wings around a Void Worm Eye
 
+## Inhabitants
+Home of **[[The Umbral Synod]]**, led by [[Styx]], with its capital at [[Gloamspire]]. The Synod controls access to the sanctums and much of the Hollows, which matters for anyone hoping to extract here. Linked to the Primordial Caves by [[The Gloam Seam]].
+
 ## Notes
-Forlorn cult idea.
+The old "Forlorn cult idea" is now the Umbral Synod.
 
 ## Research
 The University's Cave Research department has a dedicated department for this cave (containment, specimens, lab, observation, simulation, archives, field equipment, underground access). See [[University of Alta]].
