@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "lore-book"'
+    - type == "lore-book"
 views:
   - type: table
     name: All
