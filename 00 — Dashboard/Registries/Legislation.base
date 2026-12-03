@@ -1,0 +1,73 @@
+filters:
+  and:
+    - 'type == "act" || type == "reform" || type == "proposed"'
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - id
+      - type
+      - wave
+      - status
+      - ratified
+      - jurisdiction
+    sort:
+      - property: wave
+        direction: ASC
+      - property: id
+        direction: ASC
+  - type: table
+    name: Acts
+    filters:
+      and:
+        - 'type == "act"'
+    order:
+      - file.name
+      - id
+      - type
+      - wave
+      - status
+      - ratified
+      - jurisdiction
+    sort:
+      - property: wave
+        direction: ASC
+      - property: id
+        direction: ASC
+  - type: table
+    name: Reforms
+    filters:
+      and:
+        - 'type == "reform"'
+    order:
+      - file.name
+      - id
+      - type
+      - wave
+      - status
+      - ratified
+      - jurisdiction
+    sort:
+      - property: wave
+        direction: ASC
+      - property: id
+        direction: ASC
+  - type: table
+    name: Proposed
+    filters:
+      and:
+        - 'type == "proposed"'
+    order:
+      - file.name
+      - id
+      - type
+      - wave
+      - status
+      - ratified
+      - jurisdiction
+    sort:
+      - property: wave
+        direction: ASC
+      - property: id
+        direction: ASC

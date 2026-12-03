@@ -11,20 +11,10 @@ affiliation:
   - "[[WyrmTech Industries]]"
 occupation: Redstone engineer / building designer
 introduced: 2023-04-05
+cssclasses:
+  - profile
 ---
-
-# Zero
-
-> [!profile]
-> ![[Zero.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Unity]], [[Toasters]], [[Alta]], [[WyrmTech Industries]] |
-> | **Occupation** | Redstone engineer / building designer |
-> | **Introduced** | 2023-04-05 |
+![[Zero.png|portrait]]
 
 ## Overview
 Engineer and experimenter. One of Toasters' founders and later Alta's **building designer**.

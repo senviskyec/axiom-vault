@@ -9,20 +9,10 @@ affiliation:
   - "[[Toasters]]"
 occupation: Builder / agriculture
 introduced: 2023-04-05
+cssclasses:
+  - profile
 ---
-
-# Summer
-
-> [!profile]
-> ![[Summer.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Unity]], [[Toasters]] |
-> | **Occupation** | Builder / agriculture |
-> | **Introduced** | 2023-04-05 |
+![[Summer.png|portrait]]
 
 ## Overview
 One of the original four. Focused on homes and farms and helped turn spawn into a working community. A co-builder of [[Toasters]].

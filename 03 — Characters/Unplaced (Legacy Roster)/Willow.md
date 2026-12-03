@@ -8,20 +8,10 @@ affiliation:
   - "[[Alta]]"
 occupation: Waiter; son of an Archon
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Willow
-
-> [!profile]
-> ![[Willow.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Alta]] |
-> | **Occupation** | Waiter; son of an Archon |
-> | **Introduced** | — |
+![[Willow.png|portrait]]
 
 ## Overview
 The son of an Archon who works as a waiter. He meets [[Lyra]] at a political gala without her realizing his family connections. Leaked photographs of their night together turn into a citywide scandal, and Archons accuse Lyra of manipulating him to gain influence on the High Council.

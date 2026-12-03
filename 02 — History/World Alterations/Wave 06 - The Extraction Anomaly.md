@@ -1,7 +1,7 @@
 ---
 type: alteration
 wave: "06"
-date:
+date: 2024-07-21
 canon: draft
 mods:
   - Extract Rooms
@@ -27,9 +27,14 @@ An anomalous space is discovered that can produce items previously impossible to
 - [[Proposed - Extraction Prohibition Act]]
 
 ## Associated Story Arcs
-- *Not yet written; see [[Future Arcs]].*
+- **[[The Liminal Cartel]]**: Lyra's smuggling network, built on Backgrounds contraband
+  - [[The Discovery Beneath Toasters]] → [[The Liminal Cartel Revealed]] → [[The Northern Island Compound]] → [[The Resource Agreement]]
+  - [[The Dominion Accusations]] → [[The Destruction of the Supply Network]] → [[The Disappearance of Lyra]] → [[The Economic Fallout]]
+- [[Loona's Arrival]]
 
-## Story hook
-The New Cartel arc could move here: the cartel would traffic materials banned under the Extraction Acts instead of merely unregistered goods. Varian would then uncover a whole underground economy built around getting around them. See [[The Liminal Cartel]] and [[Unresolved Lore]].
+## Timeline
+- **2024-07-21:** the Backgrounds appear *(proposed date)*
+- **2024-08-04:** Unity ratifies [[Reform IV - Restricted Material Authority]] and passes Acts 019–020 *(proposed date)*
+- **2024-08-11:** Varian finds the tunnels, and the cartel arc begins
 
 See also [[The Backgrounds]].

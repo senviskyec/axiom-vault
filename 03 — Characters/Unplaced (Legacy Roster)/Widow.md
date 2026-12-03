@@ -7,20 +7,10 @@ image: "[[Widow.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Widow
-
-> [!profile]
-> ![[Widow.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Widow.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. 

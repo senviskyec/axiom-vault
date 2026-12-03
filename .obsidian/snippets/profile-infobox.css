@@ -1,0 +1,90 @@
+/* Axiom vault: character profile box.
+   Picture on the left, details table on the right.
+   Use in a note:  > [!profile]
+                   > ![[Name.png]]
+                   >
+                   > | | |
+                   > | --- | --- |
+                   > | **Status** | Alive | */
+
+.callout[data-callout="profile"] {
+  --callout-color: 140, 140, 160;
+  --callout-icon: user;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0 0 1.5em 0;
+}
+
+/* hide the "Profile" title bar */
+.callout[data-callout="profile"] > .callout-title {
+  display: none;
+}
+
+/* two columns: picture | table */
+.callout[data-callout="profile"] > .callout-content {
+  display: grid;
+  grid-template-columns: minmax(160px, 40%) 1fr;
+  gap: 1.5em;
+  align-items: start;
+}
+
+.callout[data-callout="profile"] > .callout-content > * {
+  margin: 0;
+}
+
+.callout[data-callout="profile"] img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.callout[data-callout="profile"] table {
+  width: 100%;
+  margin: 0;
+}
+
+/* the table has an empty header row; hide it */
+.callout[data-callout="profile"] thead {
+  display: none;
+}
+
+/* stack on narrow screens (phone) */
+@media (max-width: 600px) {
+  .callout[data-callout="profile"] > .callout-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== v2: character pages — Properties panel on the left, portrait on the right ===== */
+/* Use: add  cssclasses: [profile]  to the note, and put  ![[Name.png|portrait]]  as the first line of the body. */
+.profile .cm-sizer,
+.profile .markdown-preview-sizer {
+  position: relative;
+  container-type: inline-size;
+}
+.profile .metadata-container {
+  width: 56%;
+  min-height: calc(40cqw * 4 / 3);
+}
+.profile .cm-line:has(img[alt="portrait"]),
+.profile .markdown-preview-sizer > div:has(img[alt="portrait"]) {
+  position: absolute !important;
+  top: var(--portrait-top, 0px);
+  right: 0;
+  width: 40%;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.profile img[alt="portrait"] {
+  width: 100% !important;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+/* hide the housekeeping rows on character pages */
+.profile .metadata-property[data-property-key="cssclasses"],
+.profile .metadata-property[data-property-key="image"] {
+  display: none;
+}

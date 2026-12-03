@@ -13,6 +13,8 @@ views:
       - introduced
       - canon
     sort:
+      - property: affiliation
+        direction: DESC
       - property: introduced
         direction: ASC
   - type: cards

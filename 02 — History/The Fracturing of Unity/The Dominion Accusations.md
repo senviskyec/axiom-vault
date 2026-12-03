@@ -14,7 +14,7 @@ locations:
 
 # The Dominion Accusations
 
-[[Delevan]] learned of the Toasters–cartel relationship and argued that an unregulated industrial organization undermined Unity's legitimacy. At a Council meeting he proposed banning trade with the cartel. [[Varian]] opposed it because Toasters depended on those resources. [[Spectra]] asked for a negotiated solution. The Council adjourned without agreement.
+[[Delevan]] learned of the Toasters–cartel relationship and argued that Toasters was **sheltering a smuggling ring**: a founding settlement profiting from the very contraband the Extraction Acts banned, which made a mockery of Unity's legitimacy. At a Council meeting he proposed banning all trade with the cartel and enforcing [[Act 019 - Anomalous Extraction Act|Act 019]] against anyone dealing with it. [[Varian]] opposed it because Toasters depended on those supplies, and because the agreement only ever covered ordinary goods. [[Spectra]] asked for a negotiated solution. The Council adjourned without agreement.
 
 ## Recap
-Delevan demands action against the New Cartel, splitting Unity.
+Delevan demands action against the Liminal Cartel, splitting Unity.

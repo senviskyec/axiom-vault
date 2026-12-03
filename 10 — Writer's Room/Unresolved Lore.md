@@ -18,7 +18,8 @@ Decisions still open across both documents. Check them off as you settle them.
 - [ ] **The TADC premise.** The circumstances of the players' imprisonment haven't been introduced. ([[The Simulation]])
 - [ ] **Waves VI–X storylines.** Significance and Reforms set; stories and dates open.
 - [ ] **Industrial Standards Act numbering.** ([[Industrial Standards Act]])
-- [ ] **Cartel timing.** Keep it in Wave 05, or move it to Wave 06 as an Extraction-Act smuggling ring? ([[The Liminal Cartel]])
+- [x] **Cartel timing.** Moved to Wave 06 as an Extraction-Act smuggling ring, renamed [[The Liminal Cartel]].
+- [ ] **Wave 06 dates.** Proposed: Backgrounds appear 2024-07-21; Reform IV and Acts 019–020 ratified 2024-08-04. Confirm or change.
 - [ ] **The Toasters–Alta War date.** It needs Aeronautics, so Wave 07 or later. ([[The Toasters–Alta War]])
 - [ ] Server founder blank ("created by ___") on the overview page.
 

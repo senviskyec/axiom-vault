@@ -9,20 +9,10 @@ affiliation:
   - "[[New Toasters]]"
 occupation: Legislator
 introduced: 2023-04
+cssclasses:
+  - profile
 ---
-
-# Spectra
-
-> [!profile]
-> ![[Spectra.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Unity]], [[New Toasters]] |
-> | **Occupation** | Legislator |
-> | **Introduced** | 2023-04 |
+![[Spectra.png|portrait]]
 
 ## Overview
 Unity's conscience and most active lawmaker. Champions civilian protections, peaceful relations and the Council's legislative independence.

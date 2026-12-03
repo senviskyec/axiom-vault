@@ -9,22 +9,12 @@ affiliation:
   - "[[The Liminal Cartel]]"
 occupation: Industrialist, founder of Alta
 introduced: 2024-05-24
+cssclasses:
+  - profile
 aliases:
   - The Woman Beneath the City
 ---
-
-# Lyra
-
-> [!profile]
-> ![[Lyra.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Alta]], [[The Liminal Cartel]] |
-> | **Occupation** | Industrialist, founder of Alta |
-> | **Introduced** | 2024-05-24 |
+![[Lyra.png|portrait]]
 
 ## Overview
 An eccentric **maned white fox**, gorgeous and completely unbothered. An engineering genius whose real gift is **systems**: machinery, transport, infrastructure and distribution together. She led [[The Liminal Cartel]], vanished, and resurfaced as the founder of the **City of [[Alta]]**.
@@ -36,7 +26,7 @@ An eccentric **maned white fox**, gorgeous and completely unbothered. An enginee
 
 ## History
 - [[Lyra's Arrival]] after the Fifth Alteration. First to commercialize Create at industrial scale ([[World Alteration II - The Mechanical Awakening]]).
-- Ran the Liminal Cartel's hidden tunnel network from the [[Northern Island Compound]].
+- One of the first to run [[The Backgrounds]] at scale after [[Wave 06 - The Extraction Anomaly|Wave 06]]. When Reform IV made much of her haul illegal, she kept moving it anyway: [[The Liminal Cartel]], run from the [[Northern Island Compound]].
 - Signed the [[Toasters–Lyra Resource Agreement]].
 - After Delevan destroyed her tunnels, [[The Disappearance of Lyra|disappeared]] without retaliating, as though she'd been looking for a way out.
 - Built an industrial district over the [[Candy Cavity]] 10,000+ blocks from spawn and was the first to extract Arcane resources ([[Lyra's Discovery]]).

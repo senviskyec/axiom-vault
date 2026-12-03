@@ -1,0 +1,13 @@
+filters:
+  and:
+    - type == "project"
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - district
+      - department
+      - status
+      - started
+      - completed

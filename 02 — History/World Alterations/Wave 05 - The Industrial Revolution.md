@@ -34,11 +34,6 @@ A previously unknown kind of mechanical engineering arrives. Rotational power au
 - [[Lyra's Arrival]]
 - [[The Diamond Crisis]]
 - [[The Industrial Regulation Debate]]
-- [[The Discovery Beneath Toasters]]
-- [[The New Cartel Revealed]]
-- [[The Northern Island Compound]]
-- [[The Resource Agreement]]
-- [[Loona's Arrival]]
 
 ## Canonical record
 - [[World Alteration II - The Mechanical Awakening]] (in-universe record of Create's arrival)

@@ -7,20 +7,10 @@ image: "[[Grimm.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Grimm
-
-> [!profile]
-> ![[Grimm.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Grimm.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. Also appears in the name-ideas list.

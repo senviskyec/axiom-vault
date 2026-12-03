@@ -9,19 +9,10 @@ affiliation:
   - "[[Alta]]"
 occupation:
 introduced: 2024-09-15
+cssclasses:
+  - profile
 ---
-
-# Loona
-> [!profile]
-> ![[Loona.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Toasters]], [[Alta]] |
-> | **Occupation** | — |
-> | **Introduced** | 2024-09-15 |
+![[Loona.png|portrait]]
 
 ## Overview
 Independent and uninterested in politics. She arrived in [[Toasters]], caught [[Varian]]'s eye, then visited Alta, preferred it, and stayed. She and [[Lyra]] fall in love.

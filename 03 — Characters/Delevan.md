@@ -9,20 +9,10 @@ affiliation:
   - "[[New Toasters]]"
 occupation: Founder of Dominion
 introduced: 2024-02-03
+cssclasses:
+  - profile
 ---
-
-# Delevan
-
-> [!profile]
-> ![[Delevan.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Dominion]], [[New Toasters]] |
-> | **Occupation** | Founder of Dominion |
-> | **Introduced** | 2024-02-03 |
+![[Delevan.png|portrait]]
 
 ## Overview
 An egomaniac with real talent. Believes in centralized leadership and rapid development. Founder of [[Dominion]].

@@ -34,6 +34,9 @@ Nether Reactor, old villages, old-textured blocks (grass, leaves, netherrack, cr
 ## Item ideas
 Bucket of Void · Bucket of Shimmer · Bucket of Lumen · White Pumpkin · Alpha Grass/Leaves/Cobblestone/Netherrack · Static · Redstone Heart · Nether Reactor Core
 
+## The black market
+Within weeks of Wave 06, [[The Liminal Cartel]] was smuggling Backgrounds contraband into Unity's economy through hidden tunnels.
+
 ## Law
 [[Reform IV - Restricted Material Authority]] · [[Act 019 - Anomalous Extraction Act]] · [[Restricted Item Classes]] · [[Act 022 - Currency Protection Act]] · [[Proposed - Extraction Prohibition Act]]
 > [!tip] Added / reconciled in the vault

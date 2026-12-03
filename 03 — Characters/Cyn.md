@@ -8,20 +8,10 @@ affiliation:
   - "[[The Liminal Cartel]]"
 occupation: Industrialist
 introduced: 2023-05-12
+cssclasses:
+  - profile
 ---
-
-# Cyn
-
-> [!profile]
-> ![[Cyn.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[The Liminal Cartel]] |
-> | **Occupation** | Industrialist |
-> | **Introduced** | 2023-05-12 |
+![[Cyn.png|portrait]]
 
 ## Overview
 Axiom's first industrialist. Brilliant at automation and production efficiency, and increasingly at odds with Unity's regulation of private business.
@@ -31,7 +21,7 @@ Axiom's first industrialist. Brilliant at automation and production efficiency, 
 - [[Cyn's Industrial Overreach]]: her livestock facilities violated Charter Article IV, which produced the [[Industrial Standards Act]].
 - Argued for privately funded Arcane expeditions.
 - Opposed the [[Act 016 - Industrial Development Act|industrial regulation acts]].
-- Handled the industrial side of the [[Toasters–Lyra Resource Agreement]].
+- Turned the [[The Liminal Cartel|Liminal Cartel]]'s Backgrounds contraband into ordinary-looking goods, and handled the industrial side of the [[Toasters–Lyra Resource Agreement]].
 - Left the Capital region after the Civil War.
 
 ## Themes

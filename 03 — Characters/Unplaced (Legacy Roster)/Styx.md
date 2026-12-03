@@ -7,20 +7,10 @@ image: "[[Styx.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Styx
-
-> [!profile]
-> ![[Styx.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Styx.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. Closely aligned with [[Wwyrim]] and [[Zero]] in WyrmTech.

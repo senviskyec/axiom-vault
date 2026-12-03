@@ -9,20 +9,10 @@ affiliation:
   - "[[Alta]]"
 occupation: Policy drafter
 introduced: 2023-11-12
+cssclasses:
+  - profile
 ---
-
-# Storm
-
-> [!profile]
-> ![[Storm.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Unity]], [[Alta]] |
-> | **Occupation** | Policy drafter |
-> | **Introduced** | 2023-11-12 |
+![[Storm.png|portrait]]
 
 ## Overview
 A pragmatic policymaker. He built Unity's first emergency-response framework, then grew disillusioned and became Alta's **policy author**.

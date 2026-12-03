@@ -8,20 +8,11 @@ lives: 3
 image: "[[{{title}}.png]]"
 introduced:
 aliases: []
+cssclasses:
+  - profile
 ---
 
-# {{title}}
-
-> [!profile]
-> ![[{{title}}.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** |  |
-> | **Occupation** |  |
-> | **Introduced** |  |
+![[{{title}}.png|portrait]]
 
 ## Overview
 

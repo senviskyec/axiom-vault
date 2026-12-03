@@ -7,20 +7,10 @@ image: "[[Tipp.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Tipp
-
-> [!profile]
-> ![[Tipp.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Tipp.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. 

@@ -10,20 +10,10 @@ affiliation:
   - "[[New Toasters]]"
 occupation: Founder / leader of Toasters
 introduced: 2023-03-29
+cssclasses:
+  - profile
 ---
-
-# Varian
-
-> [!profile]
-> ![[Varian.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Alive |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Unity]], [[Toasters]], [[New Toasters]] |
-> | **Occupation** | Founder / leader of Toasters |
-> | **Introduced** | 2023-03-29 |
+![[Varian.png|portrait]]
 
 ## Overview
 Co-founder of Axiom alongside [[Fusion]] and the driving force behind [[Toasters]]. Ambitious, innovative, hot-tempered, and personally incompatible with [[Lyra]].
@@ -31,7 +21,7 @@ Co-founder of Axiom alongside [[Fusion]] and the driving force behind [[Toasters
 ## History
 - Co-founded the server and [[Unity]].
 - Expanded [[Toasters]] with [[Zero]] and [[Summer]], and built [[The Toasters PizzaPlex]] during the Golden Age of Toasters.
-- Uncovered the cartel tunnels ([[The Discovery Beneath Toasters]]) and confronted Lyra for **forty minutes** at the [[Northern Island Compound]]. She shrugged.
+- Uncovered the Liminal Cartel's smuggling tunnels ([[The Discovery Beneath Toasters]]) and confronted Lyra for **forty minutes** at the [[Northern Island Compound]]. She shrugged.
 - Negotiated the unratified [[Toasters–Lyra Resource Agreement]].
 - Opposed Delevan's [[The Destruction of the Supply Network|attack on the cartel]], then lost residents to Dominion and lost his town in [[The Fracturing of Toasters|the Toasters Civil War]].
 - Co-founded [[New Toasters]] with [[Delevan]] and [[Spectra]].

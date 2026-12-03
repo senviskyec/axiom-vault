@@ -7,20 +7,10 @@ image: "[[Alita.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Alita
-
-> [!profile]
-> ![[Alita.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Alita.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. 

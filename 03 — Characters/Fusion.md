@@ -10,20 +10,10 @@ occupation: Founder
 introduced: 2023-03-29
 aliases:
   - FusionZIIX
+cssclasses:
+  - profile
 ---
-
-# Fusion
-
-> [!profile]
-> ![[Fusion.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[Unity]] |
-> | **Occupation** | Founder |
-> | **Introduced** | 2023-03-29 |
+![[Fusion.png|portrait]]
 
 ## Overview
 Co-founder of the Axiom SMP with [[Varian]] (March 29, 2023), and one of the founding members of [[Unity]].

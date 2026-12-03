@@ -1,4 +1,7 @@
 {
   "showRibbon": true,
-  "cssTheme": "Blue Topaz"
+  "cssTheme": "Blue Topaz",
+  "enabledCssSnippets": [
+    "profile-infobox"
+  ]
 }

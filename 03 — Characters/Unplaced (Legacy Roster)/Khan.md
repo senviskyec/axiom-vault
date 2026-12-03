@@ -7,20 +7,10 @@ image: "[[Khan.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Khan
-
-> [!profile]
-> ![[Khan.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Khan.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. 

@@ -7,20 +7,10 @@ image: "[[Zyte.png]]"
 affiliation: []
 occupation:
 introduced:
+cssclasses:
+  - profile
 ---
-
-# Zyte
-
-> [!profile]
-> ![[Zyte.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Unknown |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | — |
-> | **Occupation** | — |
-> | **Introduced** | — |
+![[Zyte.png|portrait]]
 
 ## Overview
 From the Alta doc's alliance roster. 

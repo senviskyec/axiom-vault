@@ -1,0 +1,15 @@
+filters:
+  and:
+    - type == "nation" || type == "organization"
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - founded
+      - founders
+      - government
+      - status
+    sort:
+      - property: founded
+        direction: ASC

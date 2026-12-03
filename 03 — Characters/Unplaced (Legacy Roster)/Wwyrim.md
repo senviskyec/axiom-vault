@@ -11,20 +11,10 @@ introduced:
 aliases:
   - Wyrim
   - The First Architect
+cssclasses:
+  - profile
 ---
-
-# Wwyrim
-
-> [!profile]
-> ![[Wwyrim.png]]
->
-> | | |
-> | --- | --- |
-> | **Status** | Missing |
-> | **Crest** | Intact · 3 lives |
-> | **Affiliation** | [[WyrmTech Industries]] |
-> | **Occupation** | Founder, WyrmTech |
-> | **Introduced** | — |
+![[Wwyrim.png|portrait]]
 
 ## Overview
 Known as **The First Architect**. Founder and head of [[WyrmTech Industries]], closely aligned with [[Zero]] and [[Styx]]. Considered, along with Zero, one of the two most powerful people on the server.

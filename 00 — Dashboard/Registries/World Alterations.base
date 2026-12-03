@@ -1,0 +1,16 @@
+filters:
+  and:
+    - type == "alteration"
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - wave
+      - date
+      - mods
+      - reform
+      - canon
+    sort:
+      - property: wave
+        direction: ASC
