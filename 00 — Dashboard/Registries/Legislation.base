@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "act" || type == "reform" || type == "proposed"'
+    - type == "act" || type == "reform" || type == "proposed"
 views:
   - type: table
     name: All
@@ -21,7 +21,7 @@ views:
     name: Acts
     filters:
       and:
-        - 'type == "act"'
+        - type == "act"
     order:
       - file.name
       - id
@@ -39,7 +39,7 @@ views:
     name: Reforms
     filters:
       and:
-        - 'type == "reform"'
+        - type == "reform"
     order:
       - file.name
       - id
@@ -57,7 +57,7 @@ views:
     name: Proposed
     filters:
       and:
-        - 'type == "proposed"'
+        - type == "proposed"
     order:
       - file.name
       - id

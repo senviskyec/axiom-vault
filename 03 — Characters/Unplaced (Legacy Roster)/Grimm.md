@@ -5,7 +5,7 @@ canon: legacy
 lives: 3
 image: "[[Grimm.png]]"
 affiliation: []
-occupation:
+occupation: Founder / Leader of Primordial Colony
 introduced:
 cssclasses:
   - profile

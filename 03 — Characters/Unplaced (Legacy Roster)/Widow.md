@@ -5,7 +5,7 @@ canon: legacy
 lives: 3
 image: "[[Widow.png]]"
 affiliation: []
-occupation:
+occupation: Legislator
 introduced:
 cssclasses:
   - profile

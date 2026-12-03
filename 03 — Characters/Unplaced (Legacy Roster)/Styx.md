@@ -5,7 +5,7 @@ canon: legacy
 lives: 3
 image: "[[Styx.png]]"
 affiliation: []
-occupation:
+occupation: Cult Leader
 introduced:
 cssclasses:
   - profile

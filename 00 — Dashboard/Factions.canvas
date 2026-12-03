@@ -1,314 +1,42 @@
 {
- "nodes": [
-  {
-   "id": "unity",
-   "type": "file",
-   "file": "04 — Nations & Organizations/Unity/Unity.md",
-   "x": 0,
-   "y": 0,
-   "width": 260,
-   "height": 80,
-   "color": "4"
-  },
-  {
-   "id": "toasters",
-   "type": "file",
-   "file": "04 — Nations & Organizations/Toasters/Toasters.md",
-   "x": -400,
-   "y": 250,
-   "width": 260,
-   "height": 80,
-   "color": "3"
-  },
-  {
-   "id": "dominion",
-   "type": "file",
-   "file": "04 — Nations & Organizations/Dominion/Dominion.md",
-   "x": 0,
-   "y": 250,
-   "width": 260,
-   "height": 80,
-   "color": "1"
-  },
-  {
-   "id": "newt",
-   "type": "file",
-   "file": "04 — Nations & Organizations/New Toasters/New Toasters.md",
-   "x": -200,
-   "y": 500,
-   "width": 260,
-   "height": 80,
-   "color": "3"
-  },
-  {
-   "id": "alta",
-   "type": "file",
-   "file": "04 — Nations & Organizations/Alta/Alta.md",
-   "x": 600,
-   "y": 500,
-   "width": 260,
-   "height": 80,
-   "color": "5"
-  },
-  {
-   "id": "cartel",
-   "type": "file",
-   "file": "04 — Nations & Organizations/The Liminal Cartel/The Liminal Cartel.md",
-   "x": 600,
-   "y": 150,
-   "width": 260,
-   "height": 80,
-   "color": "6"
-  },
-  {
-   "id": "lyra",
-   "type": "file",
-   "file": "03 — Characters/Lyra.md",
-   "x": 1000,
-   "y": 300,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "varian",
-   "type": "file",
-   "file": "03 — Characters/Varian.md",
-   "x": -800,
-   "y": 250,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "delevan",
-   "type": "file",
-   "file": "03 — Characters/Delevan.md",
-   "x": 300,
-   "y": 350,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "spectra",
-   "type": "file",
-   "file": "03 — Characters/Spectra.md",
-   "x": -350,
-   "y": 0,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "cyn",
-   "type": "file",
-   "file": "03 — Characters/Cyn.md",
-   "x": 1000,
-   "y": 100,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "zero",
-   "type": "file",
-   "file": "03 — Characters/Zero.md",
-   "x": 1000,
-   "y": 550,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "storm",
-   "type": "file",
-   "file": "03 — Characters/Storm.md",
-   "x": 1000,
-   "y": 700,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "loona",
-   "type": "file",
-   "file": "03 — Characters/Loona.md",
-   "x": 1350,
-   "y": 300,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "zenith",
-   "type": "file",
-   "file": "04 — Nations & Organizations/Alta/The Zenith.md",
-   "x": 450,
-   "y": 750,
-   "width": 260,
-   "height": 80
-  },
-  {
-   "id": "nadir",
-   "type": "file",
-   "file": "04 — Nations & Organizations/Alta/The Nadir.md",
-   "x": 750,
-   "y": 750,
-   "width": 260,
-   "height": 80
-  }
- ],
- "edges": [
-  {
-   "id": "e1",
-   "fromNode": "toasters",
-   "toNode": "unity",
-   "fromSide": "top",
-   "toSide": "bottom",
-   "label": "member"
-  },
-  {
-   "id": "e2",
-   "fromNode": "dominion",
-   "toNode": "unity",
-   "fromSide": "top",
-   "toSide": "bottom",
-   "label": "member"
-  },
-  {
-   "id": "e3",
-   "fromNode": "newt",
-   "toNode": "unity",
-   "fromSide": "top",
-   "toSide": "bottom",
-   "label": "member"
-  },
-  {
-   "id": "e4",
-   "fromNode": "toasters",
-   "toNode": "newt",
-   "fromSide": "bottom",
-   "toSide": "top",
-   "label": "succeeded by"
-  },
-  {
-   "id": "e5",
-   "fromNode": "alta",
-   "toNode": "unity",
-   "fromSide": "top",
-   "toSide": "right",
-   "label": "refuses to join"
-  },
-  {
-   "id": "e6",
-   "fromNode": "dominion",
-   "toNode": "cartel",
-   "fromSide": "right",
-   "toSide": "left",
-   "label": "destroyed supply network"
-  },
-  {
-   "id": "e7",
-   "fromNode": "cartel",
-   "toNode": "toasters",
-   "fromSide": "left",
-   "toSide": "top",
-   "label": "resource agreement"
-  },
-  {
-   "id": "e8",
-   "fromNode": "lyra",
-   "toNode": "cartel",
-   "fromSide": "left",
-   "toSide": "right",
-   "label": "leads"
-  },
-  {
-   "id": "e9",
-   "fromNode": "lyra",
-   "toNode": "alta",
-   "fromSide": "bottom",
-   "toSide": "right",
-   "label": "founds"
-  },
-  {
-   "id": "e10",
-   "fromNode": "varian",
-   "toNode": "toasters",
-   "fromSide": "right",
-   "toSide": "left",
-   "label": "leads"
-  },
-  {
-   "id": "e11",
-   "fromNode": "delevan",
-   "toNode": "dominion",
-   "fromSide": "left",
-   "toSide": "right",
-   "label": "founds"
-  },
-  {
-   "id": "e12",
-   "fromNode": "newt",
-   "toNode": "alta",
-   "fromSide": "right",
-   "toSide": "left",
-   "label": "war (one missile)"
-  },
-  {
-   "id": "e13",
-   "fromNode": "cyn",
-   "toNode": "cartel",
-   "fromSide": "left",
-   "toSide": "right",
-   "label": "industrial associate"
-  },
-  {
-   "id": "e14",
-   "fromNode": "zero",
-   "toNode": "alta",
-   "fromSide": "left",
-   "toSide": "right",
-   "label": "building design"
-  },
-  {
-   "id": "e15",
-   "fromNode": "storm",
-   "toNode": "alta",
-   "fromSide": "left",
-   "toSide": "right",
-   "label": "policy"
-  },
-  {
-   "id": "e16",
-   "fromNode": "loona",
-   "toNode": "lyra",
-   "fromSide": "left",
-   "toSide": "right",
-   "label": "partner"
-  },
-  {
-   "id": "e17",
-   "fromNode": "alta",
-   "toNode": "zenith",
-   "fromSide": "bottom",
-   "toSide": "top"
-  },
-  {
-   "id": "e18",
-   "fromNode": "alta",
-   "toNode": "nadir",
-   "fromSide": "bottom",
-   "toSide": "top"
-  },
-  {
-   "id": "e19",
-   "fromNode": "spectra",
-   "toNode": "unity",
-   "fromSide": "right",
-   "toSide": "left",
-   "label": "legislator"
-  },
-  {
-   "id": "e20",
-   "fromNode": "varian",
-   "toNode": "lyra",
-   "fromSide": "top",
-   "toSide": "top",
-   "label": "rivals"
-  }
- ]
+	"nodes":[
+		{"id":"unity","type":"file","file":"04 — Nations & Organizations/Unity/Unity.md","x":0,"y":0,"width":260,"height":80,"color":"4"},
+		{"id":"toasters","type":"file","file":"04 — Nations & Organizations/Toasters/Toasters.md","x":-400,"y":250,"width":260,"height":80,"color":"3"},
+		{"id":"dominion","type":"file","file":"04 — Nations & Organizations/Dominion/Dominion.md","x":0,"y":250,"width":260,"height":80,"color":"1"},
+		{"id":"newt","type":"file","file":"04 — Nations & Organizations/New Toasters/New Toasters.md","x":-200,"y":500,"width":260,"height":80,"color":"3"},
+		{"id":"alta","type":"file","file":"04 — Nations & Organizations/Alta/Alta.md","x":600,"y":500,"width":260,"height":80,"color":"5"},
+		{"id":"cartel","type":"file","file":"04 — Nations & Organizations/The Liminal Cartel/The Liminal Cartel.md","x":600,"y":150,"width":260,"height":80,"color":"6"},
+		{"id":"lyra","type":"file","file":"03 — Characters/Lyra.md","x":1000,"y":300,"width":260,"height":80},
+		{"id":"varian","type":"file","file":"03 — Characters/Varian.md","x":-800,"y":250,"width":260,"height":80},
+		{"id":"delevan","type":"file","file":"03 — Characters/Delevan.md","x":300,"y":350,"width":260,"height":80},
+		{"id":"spectra","type":"file","file":"03 — Characters/Spectra.md","x":-350,"y":0,"width":260,"height":80},
+		{"id":"cyn","type":"file","file":"03 — Characters/Cyn.md","x":1000,"y":100,"width":260,"height":80},
+		{"id":"zero","type":"file","file":"03 — Characters/Zero.md","x":1000,"y":550,"width":260,"height":80},
+		{"id":"storm","type":"file","file":"03 — Characters/Storm.md","x":1000,"y":700,"width":260,"height":80},
+		{"id":"loona","type":"file","file":"03 — Characters/Loona.md","x":1350,"y":300,"width":260,"height":80},
+		{"id":"zenith","type":"file","file":"04 — Nations & Organizations/Alta/The Zenith.md","x":450,"y":750,"width":260,"height":80},
+		{"id":"nadir","type":"file","file":"04 — Nations & Organizations/Alta/The Nadir.md","x":750,"y":750,"width":260,"height":80}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"toasters","toNode":"unity","fromSide":"top","toSide":"bottom","label":"member"},
+		{"id":"e2","fromNode":"dominion","toNode":"unity","fromSide":"top","toSide":"bottom","label":"member"},
+		{"id":"e3","fromNode":"newt","toNode":"unity","fromSide":"top","toSide":"bottom","label":"member"},
+		{"id":"e4","fromNode":"toasters","toNode":"newt","fromSide":"bottom","toSide":"top","label":"succeeded by"},
+		{"id":"e5","fromNode":"alta","toNode":"unity","fromSide":"top","toSide":"right","label":"refuses to join"},
+		{"id":"e6","fromNode":"dominion","toNode":"cartel","fromSide":"right","toSide":"left","label":"destroyed supply network"},
+		{"id":"e7","fromNode":"cartel","toNode":"toasters","fromSide":"left","toSide":"top","label":"resource agreement"},
+		{"id":"e8","fromNode":"lyra","toNode":"cartel","fromSide":"left","toSide":"right","label":"leads"},
+		{"id":"e9","fromNode":"lyra","toNode":"alta","fromSide":"bottom","toSide":"right","label":"founds"},
+		{"id":"e10","fromNode":"varian","toNode":"toasters","fromSide":"right","toSide":"left","label":"leads"},
+		{"id":"e11","fromNode":"delevan","toNode":"dominion","fromSide":"left","toSide":"right","label":"founds"},
+		{"id":"e12","fromNode":"newt","toNode":"alta","fromSide":"right","toSide":"left","label":"war (one missile)"},
+		{"id":"e13","fromNode":"cyn","toNode":"cartel","fromSide":"left","toSide":"right","label":"industrial associate"},
+		{"id":"e14","fromNode":"zero","toNode":"alta","fromSide":"left","toSide":"right","label":"building design"},
+		{"id":"e15","fromNode":"storm","toNode":"alta","fromSide":"left","toSide":"right","label":"policy"},
+		{"id":"e16","fromNode":"loona","toNode":"lyra","fromSide":"left","toSide":"right","label":"partner"},
+		{"id":"e17","fromNode":"alta","toNode":"zenith","fromSide":"bottom","toSide":"top"},
+		{"id":"e18","fromNode":"alta","toNode":"nadir","fromSide":"bottom","toSide":"top"},
+		{"id":"e19","fromNode":"spectra","toNode":"unity","fromSide":"right","toSide":"left","label":"legislator"},
+		{"id":"e20","fromNode":"varian","toNode":"lyra","fromSide":"top","toSide":"top","label":"rivals"}
+	]
 }
