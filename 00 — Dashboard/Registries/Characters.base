@@ -1,0 +1,25 @@
+filters:
+  and:
+    - type == "character"
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - status
+      - lives
+      - affiliation
+      - occupation
+      - introduced
+      - canon
+    sort:
+      - property: introduced
+        direction: ASC
+  - type: cards
+    name: Gallery
+    order:
+      - file.name
+      - status
+      - lives
+      - affiliation
+    image: note.image

@@ -1,0 +1,29 @@
+---
+type: alteration
+wave: "09"
+date:
+canon: draft
+mods:
+  - Iron's Spells 'n Spellbooks + add-ons
+reform: Reform VI - Arcane Practices
+---
+
+# Wave 09 - The Arcane Awakening
+
+## Overview
+Magic is discovered as a way to directly change the physical properties of the world.
+
+## Introduced Modifications
+- Iron's Spells 'n Spellbooks + add-ons
+
+## Reforms
+- [[Reform VI - Arcane Practices]]
+
+## Acts and Legislation
+- [[Act 030 - Magical Research Act]]
+- [[Act 031 - Spellcasting and Public Safety Act]]
+- [[Act 032 - Arcane Armament Act]]
+- [[Proposed - Canonical Restoration Act]]
+
+## Associated Story Arcs
+- *Not yet written; see [[Future Arcs]].*
