@@ -1,7 +1,7 @@
 ---
 type: character
 status: alive
-canon: canon
+canon: How do canon
 lives: 3
 image: "[[Lyra.png]]"
 affiliation:
