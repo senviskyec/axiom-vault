@@ -30,8 +30,10 @@ An eccentric **maned white fox**, gorgeous and completely unbothered. An enginee
 - Signed the [[Toasters–Lyra Resource Agreement]].
 - After Delevan destroyed her tunnels, [[The Disappearance of Lyra|disappeared]] without retaliating, as though she'd been looking for a way out, possibly by way of the Forlorn Hollows and a deal with [[Styx]] ([[The Veiled Accord]]).
 - Supplied the Umbral Synod with Create machinery during [[The Seam War]], which held the Mourning Gates and cost her Grimm's trust.
+- Saved Queen Nectar's borders and won the right to build above the Cavity ([[The Sugar Charter Signed]]).
 - Built an industrial district over the [[Candy Cavity]] 10,000+ blocks from spawn and was the first to extract Arcane resources ([[Lyra's Discovery]]).
-- [[The Founding of Alta|Founded Alta]] (13 districts) and handled planning and infrastructure.
+- [[The Founding of Alta|Founded Alta]] (13 districts) and handled planning and infrastructure. Cleared the licowitch depths that became the Nadir ([[The Sour Reaches Campaign]]).
+- Acquired a secret nuclear deterrent through Cyn and Voss ([[The Quiet Arsenal]]).
 - Declined to join Unity, then ended [[The Toasters–Alta War]] with a single missile.
 - Built the [[Freight Networks|freight network]] that made the old elytra and minecart lines obsolete.
 - Remade Varian's PizzaPlex at a much larger scale with a full FNAF World amusement park ([[Alta PizzaPlex and FNAF World]]).
@@ -40,6 +42,8 @@ An eccentric **maned white fox**, gorgeous and completely unbothered. An enginee
 - [[Loona]]: partner. They fall in love after Loona chooses to stay in Alta.
 - [[Varian]]: rival.
 - [[Cyn]]: industrial associate.
+- [[Nectar]]: partner and landlord ([[The Sugar Charter]]).
+- [[Voss]]: protected scientist; source of Alta's secret arsenal ([[The Quiet Arsenal]]).
 - [[Styx]]: treaty partner ([[The Veiled Accord]]).
 - [[Grimm]]: distrusts her for arming the Synod in [[The Seam War]].
 - [[Spectra]]: blackmailer and adversary (see lore books).

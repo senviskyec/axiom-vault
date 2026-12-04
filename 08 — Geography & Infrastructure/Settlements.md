@@ -14,6 +14,9 @@ type: index
 
 | [[Amberseat]] ([[The Amber Crown]]) | 2023 / 2025-01 | Active | **Independent** |
 | [[Gloamspire]] ([[The Umbral Synod]]) | 2023 / 2025-01 | Active | **Independent** |
+| [[The Caramel Palace]] ([[The Sugarcourt]]) | 2023 | Active | **Independent** |
+| [[Brinehold]] ([[The Abyssal Colony]]) | 2023 | Active | **Independent** |
+| [[Radrock Laboratory]] ([[Voss]]) | 2024 | Active | **Independent** |
 
 Registry: [[Nations.base]]
 

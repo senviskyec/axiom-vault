@@ -14,5 +14,5 @@ Player characters ("members") hold crests and canonical lives. See [[Crest Syste
 - Colonists and other recognized civilians come under [[Reform II - Emergency Authority|emergency]] and civilian-protection law.
 
 ## Artificial entities
-- Animatronics count as manufactured machines *unless shown otherwise*: [[Act 027 - Animatronics and Automated Entities Act]].
+- Animatronics count as manufactured machines *unless shown otherwise*: [[Act 029 - Animatronics and Automated Entities Act]].
 - [[Proposed - Artificial Consciousness Act]], indefinitely postponed, leaves open whether NPCs (and the players themselves; see [[The Simulation]]) are conscious.

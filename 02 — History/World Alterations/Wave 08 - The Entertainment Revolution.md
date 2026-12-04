@@ -22,9 +22,9 @@ Sophisticated entertainment facilities, animatronics and more unfamiliar organis
 - None.
 
 ## Acts and Legislation
-- [[Act 027 - Animatronics and Automated Entities Act]]
-- [[Act 028 - Public Entertainment Safety Act]]
-- [[Act 029 - Exotic Organism Classification Act]]
+- [[Act 029 - Animatronics and Automated Entities Act]]
+- [[Act 030 - Public Entertainment Safety Act]]
+- [[Act 031 - Exotic Organism Classification Act]]
 - [[Proposed - Artificial Consciousness Act]]
 
 ## Associated Story Arcs

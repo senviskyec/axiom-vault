@@ -20,9 +20,9 @@ Magic is discovered as a way to directly change the physical properties of the w
 - [[Reform VI - Arcane Practices]]
 
 ## Acts and Legislation
-- [[Act 030 - Magical Research Act]]
-- [[Act 031 - Spellcasting and Public Safety Act]]
-- [[Act 032 - Arcane Armament Act]]
+- [[Act 032 - Magical Research Act]]
+- [[Act 033 - Spellcasting and Public Safety Act]]
+- [[Act 034 - Arcane Armament Act]]
 - [[Proposed - Canonical Restoration Act]]
 
 ## Associated Story Arcs

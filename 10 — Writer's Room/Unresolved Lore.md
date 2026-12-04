@@ -38,6 +38,11 @@ Decisions still open across both documents. Check them off as you settle them.
 | Wwyrim, Alita, Zyte, Tipp, Khan, Widow | absent | WyrmTech roster | [[Unplaced Characters]] (Styx and Grimm now placed) |
 
 ## Other questions
+- [ ] **New dates.** Wave 07 (2025-10), the Toxic Flash (2026-02), the Atomic Acts (2026-03) and the Candy Cavity events are proposals.
+- [ ] **Act renumbering.** Acts 027–038 became 029–040 to fit the two new nuclear acts (027, 028) into Wave 07. Undo it if you'd rather number by date passed.
+- [ ] **Cyn and Voss.** "Close": friends, partners, something more? ([[Cyn and Voss]])
+- [ ] **Who does Nyra trust?** Nectar so far. Anyone else? ([[Nyra]])
+- [ ] **The licowitches.** Driven deeper, not destroyed. Do they come back? ([[Candy Cavity]])
 - [ ] **Seam War details.** The war is canon; its name, dates (Feb–Sep 2025), cause and battles are proposals. ([[The Seam War]])
 - [ ] **Seam War casualties.** Did Styx, Grimm or anyone else lose a canonical life? ([[Crest System]])
 - [ ] **Veiled Accord timing.** Made during Lyra's disappearance (Oct 2024), or later? ([[The Veiled Accord]])

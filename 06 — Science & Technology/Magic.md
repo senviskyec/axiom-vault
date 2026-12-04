@@ -14,6 +14,6 @@ Discovered in [[Wave 09 - The Arcane Awakening]] (Iron's Spells 'n Spellbooks + 
 - Reconfigured so **each spell school requires interacting with one or more [[Arcane Spaces]]**.
 - Progression: Create → Sturdy Sheets → new machinery → spells (see [[Mechanical Engineering]]).
 - Bridge: [[Hexcore]] / Create Arcane.
-- Law: [[Reform VI - Arcane Practices]], Acts 030–032.
+- Law: [[Reform VI - Arcane Practices]], Acts 032–034.
 - Alta's High Chancellor must have **1 Arcane School unlocked** to run.
 - University: Arcane (Iron's Spells) Hall.

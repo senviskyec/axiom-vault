@@ -1,6 +1,6 @@
 ---
 type: act
-id: "034"
+id: "036"
 wave: 10
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Ancient Relic Protection Act
 ---
 
-# Act 034 — Ancient Relic Protection Act
+# Act 036 — Ancient Relic Protection Act
 
 **World Alteration:** [[Wave 10 - The Cataclysm]]
 

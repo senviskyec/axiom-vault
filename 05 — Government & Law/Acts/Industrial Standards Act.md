@@ -20,4 +20,4 @@ Unity's first major piece of economic legislation, passed after the [[Inspection
 ## History
 See [[The Industrial Standards Act (Event)]].
 > [!warning] Continuity
-> Named in the Server Lore timeline but missing from the numbered Act list (001–038). Options: give it a number (e.g. renumber as Act 006 and shift the rest), make it an amendment of [[Act 003 - Civilian and Animal Welfare Act]], or treat it as a **Resolution**.
+> Named in the Server Lore timeline but missing from the numbered Act list (001–040). Options: give it a number (e.g. renumber as Act 006 and shift the rest), make it an amendment of [[Act 003 - Civilian and Animal Welfare Act]], or treat it as a **Resolution**.

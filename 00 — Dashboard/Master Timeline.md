@@ -26,7 +26,9 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 | --- | --- |
 | 2023-08-20 | [[The Arcane Jurisdiction Debate]] → Reform I |
 | 2023-09 | [[The First Expedition]] (Grimm stays behind) *(proposed)* |
+| 2023-10 | [[The Sugarcourt Rises]] (Nectar) *(proposed)* |
 | 2023-11 | [[The Sanctuary in the Hollows]] (Styx) *(proposed)* |
+| 2023-12 | [[The Abyssal Colony Founded]] (Nyra) *(proposed)* |
 
 ## Wave 02 — [[Wave 02 - The Material Expansion|The Material Expansion]] (2023-09-17)
 | 2023-09/10 | [[The Reconstruction of Toasters]] |
@@ -65,7 +67,9 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 | 2024-10-06 | [[The Dominion Accusations]] |
 | --- | --- |
 | 2024-10-13 | [[The Destruction of the Supply Network]] |
+| 2024-08 | [[The Radrock Laboratory]] (Voss) *(proposed)* |
 | 2024-10-20 | [[The Disappearance of Lyra]] (and possibly [[The Veiled Accord]]) |
+| 2024-11 | [[The Sugar Charter Signed]] *(proposed)* |
 | 2024-10/11 | [[The Economic Fallout]] |
 
 ## The Toasters Civil War
@@ -78,6 +82,7 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 | 2025-01 | [[The Scattered Members]] |
 | --- | --- |
 | 2025-01 | [[Two Nations Beneath]] *(proposed)* |
+| 2025-02 | [[Cyn and Voss]] *(proposed)* |
 
 ## [[The Seam War]] (proposed dates)
 | 2025-02 | [[The Gloam Seam (Event)\|The Gloam Seam]] |
@@ -92,12 +97,22 @@ Canon follows **Server Lore** (the revised timeline). Dates for Waves 06–11 ar
 | TBD | [[Lyra's Discovery]] |
 | --- | --- |
 | TBD | [[The Founding of Alta]] |
+| 2025 | [[The Sour Reaches Campaign]] (the Nadir is cleared) *(proposed)* |
 | TBD | [[The Founding of New Toasters]] |
 | TBD (≥ Wave 07) | [[The Toasters–Alta War]] |
 | TBD | [[The Freight Revolution]] |
 
+## Wave 07 and the Atomic Age (proposed dates)
+| 2025-10 | [[Wave 07 - The Aeronautical Revolution]] |
+| --- | --- |
+| 2025-11 | [[Act 025 - Nuclear Energy Act]] |
+| 2026-02 | [[The Toxic Flash]] · [[Emergency Order 001 - Toxic Caves Exclusion Order]] |
+| 2026-02 | [[The Poisoned Current]] |
+| 2026-03 | [[The Atomic Acts]] |
+| 2026 | [[The Quiet Arsenal]] |
+
 ## Not yet dated
-- [[Wave 07 - The Aeronautical Revolution]] · [[Wave 08 - The Entertainment Revolution]] · [[Wave 09 - The Arcane Awakening]] · [[Wave 10 - The Cataclysm]] · [[Wave 11 - The Outer Frontier]]
+- [[Wave 08 - The Entertainment Revolution]] · [[Wave 09 - The Arcane Awakening]] · [[Wave 10 - The Cataclysm]] · [[Wave 11 - The Outer Frontier]]
 - Later arcs (Alta era): see [[Future Arcs]] and [[Lore Books]].
 
 Visual version: [[Timeline.canvas]]

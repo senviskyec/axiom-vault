@@ -13,7 +13,7 @@ locations:
 
 # The Founding of Alta
 
-Lyra offered hospitality in exchange for help taking more control of the Candy Cavity, along with a **written agreement not to contact anyone outside her region**.
+Lyra offered hospitality in exchange for help taking more control of the Candy Cavity (this became [[The Sour Reaches Campaign]]), along with a **written agreement not to contact anyone outside her region**.
 
 During that meeting, [[Zero]] asked what Lyra's endgame was. She described her vision of the **City of [[Alta]]**, an advanced city of **13 districts**. They agreed to help with the megaproject and to draft designs for the buildings filling the districts:
 

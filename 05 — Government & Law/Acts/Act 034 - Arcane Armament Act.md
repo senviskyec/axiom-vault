@@ -1,6 +1,6 @@
 ---
 type: act
-id: "032"
+id: "034"
 wave: "09"
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Arcane Armament Act
 ---
 
-# Act 032 — Arcane Armament Act
+# Act 034 — Arcane Armament Act
 
 **World Alteration:** [[Wave 09 - The Arcane Awakening]]
 

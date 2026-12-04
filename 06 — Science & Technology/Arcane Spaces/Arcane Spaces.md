@@ -23,7 +23,18 @@ They are the foundation of [[Alta]]'s wealth, technology and political power, an
 | [[Candy Cavity]] | Food and chemical production. **Alta sits on it** | Chocolate |
 
 ## Civilizations beneath
-Two of the six spaces are home to independent nations that grew up outside surface politics: **[[The Amber Crown]]** in the Primordial Caves and **[[The Umbral Synod]]** in the Forlorn Hollows. They fought [[The Seam War]] in 2025. Both reject Unity's claim under [[Reform I - Arcane Jurisdiction]].
+Independent peoples grew up in the caves, out of the surface's sight:
+
+| Space | Who lives there |
+| --- | --- |
+| [[Primordial Caves]] | [[The Amber Crown]] ([[Grimm]]) |
+| [[Forlorn Hollows]] | [[The Umbral Synod]] ([[Styx]]) |
+| [[Candy Cavity]] | [[The Sugarcourt]] ([[Nectar]]), with [[Alta]] above and [[The Nadir]] carved from its depths |
+| [[Abyssal Chasm]] | [[The Abyssal Colony]] ([[Nyra]]) |
+| [[Toxic Caves]] | No nation: just [[Voss]] and his [[Radrock Laboratory]] |
+| [[Magnetic Caves]] | Unclaimed |
+
+The Crown and the Synod fought [[The Seam War]] in 2025. None of them accept Unity's claim under [[Reform I - Arcane Jurisdiction]].
 
 ## Unconfirmed Arcane Spaces (12)
 The Alta doc lists 18 spaces in total. Server Lore recognizes only six, so the other twelve are filed as **undiscovered / rumored**, ready to be "found" in later waves or arcs:

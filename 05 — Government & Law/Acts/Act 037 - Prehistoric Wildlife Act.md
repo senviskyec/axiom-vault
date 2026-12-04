@@ -1,6 +1,6 @@
 ---
 type: act
-id: "035"
+id: "037"
 wave: 10
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Prehistoric Wildlife Act
 ---
 
-# Act 035 — Prehistoric Wildlife Act
+# Act 037 — Prehistoric Wildlife Act
 
 **World Alteration:** [[Wave 10 - The Cataclysm]]
 

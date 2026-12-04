@@ -26,6 +26,9 @@ Regulates nuclear technology.
 - Facility operators are liable for environmental contamination.
 - Nuclear research may face extra safety requirements.
 
+## History
+Passed soon after [[Wave 07 - The Aeronautical Revolution|Wave 07]] *(proposed 2025-11)*, when Create Nuclear made reactors possible. Its liability clause became the legal basis for the Abyssal Colony's grievance after [[The Poisoned Current]], and Unity had no way to enforce it.
+
 ## Voting Record
 - In favor: TBD
 - Opposed: TBD

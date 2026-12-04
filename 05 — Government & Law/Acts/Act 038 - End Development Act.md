@@ -1,6 +1,6 @@
 ---
 type: act
-id: "036"
+id: "038"
 wave: 11
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - End Development Act
 ---
 
-# Act 036 — End Development Act
+# Act 038 — End Development Act
 
 **World Alteration:** [[Wave 11 - The Outer Frontier]]
 

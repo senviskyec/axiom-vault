@@ -1,6 +1,6 @@
 ---
 type: act
-id: "037"
+id: "039"
 wave: 11
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Dimensional Transportation Act
 ---
 
-# Act 037 — Dimensional Transportation Act
+# Act 039 — Dimensional Transportation Act
 
 **World Alteration:** [[Wave 11 - The Outer Frontier]]
 

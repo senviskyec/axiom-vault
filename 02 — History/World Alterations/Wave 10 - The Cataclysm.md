@@ -22,9 +22,9 @@ Extraordinarily powerful entities, unfamiliar prehistoric organisms, ancient str
 - [[Reform VII - Extraordinary Threats]]
 
 ## Acts and Legislation
-- [[Act 033 - Cataclysm Response Act]]
-- [[Act 034 - Ancient Relic Protection Act]]
-- [[Act 035 - Prehistoric Wildlife Act]]
+- [[Act 035 - Cataclysm Response Act]]
+- [[Act 036 - Ancient Relic Protection Act]]
+- [[Act 037 - Prehistoric Wildlife Act]]
 - [[Proposed - International Anomaly Research Authority Act]]
 
 ## Associated Story Arcs

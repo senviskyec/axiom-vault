@@ -1,6 +1,6 @@
 ---
 type: act
-id: "028"
+id: "030"
 wave: "08"
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Public Entertainment Safety Act
 ---
 
-# Act 028 — Public Entertainment Safety Act
+# Act 030 — Public Entertainment Safety Act
 
 **World Alteration:** [[Wave 08 - The Entertainment Revolution]]
 

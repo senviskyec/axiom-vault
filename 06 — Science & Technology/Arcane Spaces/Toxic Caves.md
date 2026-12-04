@@ -31,6 +31,9 @@ Chemical processing, sulfur, waste handling, contaminated factories and dangerou
 - **Renewable stone:** Radrock (cobblestone mixed with toxic paste)
 - **Key recipe:** Nuclear Furnace Components and Nuclear Bombs around a Void Worm Eye (both items currently broken; fix)
 
+## Inhabitants
+No nation, just **[[Voss]]**, alone in the [[Radrock Laboratory]], with [[Cyn]]'s refinery beside it. Site of [[The Toxic Flash]], the first atomic test. Closed to Unity citizens by [[Emergency Order 001 - Toxic Caves Exclusion Order|Emergency Order 001]].
+
 ## Notes
 KubeJS: bulk corroding recipe type; acid filling turns radrock into acidic radrock; green soylent recipe; crush sulfur → sulfur dust; crush radrock → uranium shard (20%). Old draft: Zero researched this cave for years from a hidden lab.
 

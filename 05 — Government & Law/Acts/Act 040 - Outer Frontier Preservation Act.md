@@ -1,6 +1,6 @@
 ---
 type: act
-id: "038"
+id: "040"
 wave: 11
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Outer Frontier Preservation Act
 ---
 
-# Act 038 — Outer Frontier Preservation Act
+# Act 040 — Outer Frontier Preservation Act
 
 **World Alteration:** [[Wave 11 - The Outer Frontier]]
 

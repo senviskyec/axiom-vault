@@ -1,6 +1,6 @@
 ---
 type: act
-id: "027"
+id: "029"
 wave: "08"
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Animatronics and Automated Entities Act
 ---
 
-# Act 027 — Animatronics and Automated Entities Act
+# Act 029 — Animatronics and Automated Entities Act
 
 **World Alteration:** [[Wave 08 - The Entertainment Revolution]]
 

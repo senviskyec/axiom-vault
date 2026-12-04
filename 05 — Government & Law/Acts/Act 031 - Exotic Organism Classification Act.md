@@ -1,6 +1,6 @@
 ---
 type: act
-id: "029"
+id: "031"
 wave: "08"
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Exotic Organism Classification Act
 ---
 
-# Act 029 — Exotic Organism Classification Act
+# Act 031 — Exotic Organism Classification Act
 
 **World Alteration:** [[Wave 08 - The Entertainment Revolution]]
 

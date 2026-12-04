@@ -16,6 +16,9 @@ aliases:
 
 An advanced city of **13 districts**, founded by [[Lyra]] more than 10,000 blocks from spawn on top of the [[Candy Cavity]]. It **refused to join [[Unity]]**. It is the main civilization of the world and the focus of the planned website ("Axiom SMP — City of Alta").
 
+## Beneath Alta
+Alta stands on the [[Candy Cavity]]. Directly below the city is Queen [[Nectar]]'s kingdom, [[The Sugarcourt]], and below that, carved out of the Cavity's licowitch-held depths, is [[The Nadir]]. Alta's right to be there comes from [[The Sugar Charter]] (2024). See [[Candy Cavity#The kingdom beneath Alta]].
+
 ## Founding roles
 - **[[Lyra]]**: city planning and infrastructure
 - **[[Storm]]**: policy (see [[The Accord]])

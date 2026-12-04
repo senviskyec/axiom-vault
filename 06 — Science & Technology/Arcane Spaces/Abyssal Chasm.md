@@ -29,6 +29,9 @@ Deep-water research, specialized machinery, underwater logistics, pressure chamb
 - **Renewable stone:** Abyssmarine (muck + cobblestone?)
 - **Key recipe:** Depth Charges and Immortal Embryos around a Void Worm Eye
 
+## Inhabitants
+Home of **[[The Abyssal Colony]]**, led by [[Nyra]] from [[Brinehold]], and of Bubbles, her pet Hullbreaker. Hostile to outsiders. Poisoned by fallout from Voss's test ([[The Poisoned Current]]). Alta's planned "Hullbreaker Shipyard" here is a provocation waiting to happen.
+
 ## Notes
 Subnautica-style deep-sea containment facility idea: primary containment, a virus research station, maybe a Kharaa-like disease added to the cave.
 

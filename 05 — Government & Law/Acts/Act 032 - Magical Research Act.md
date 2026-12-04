@@ -1,6 +1,6 @@
 ---
 type: act
-id: "030"
+id: "032"
 wave: "09"
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Magical Research Act
 ---
 
-# Act 030 — Magical Research Act
+# Act 032 — Magical Research Act
 
 **World Alteration:** [[Wave 09 - The Arcane Awakening]]
 

@@ -22,7 +22,8 @@ Axiom's first industrialist. Brilliant at automation and production efficiency, 
 - Argued for privately funded Arcane expeditions.
 - Opposed the [[Act 016 - Industrial Development Act|industrial regulation acts]].
 - Turned the [[The Liminal Cartel|Liminal Cartel]]'s Backgrounds contraband into ordinary-looking goods, and handled the industrial side of the [[Toasters–Lyra Resource Agreement]].
-- Left the Capital region after the Civil War.
+- Left the Capital region after the Civil War and found [[Voss]] in the Toxic Caves ([[Cyn and Voss]]). Built his uranium supply chain.
+- Brokered [[The Quiet Arsenal]]: the reason Alta has nuclear weapons.
 
 ## Themes
 Her success isn't necessarily illegal, but legislation keeps getting written in response to her. She is a natural candidate to become one of Unity's loudest critics (see [[Proposed - Artificial Resource Production Act]]).
@@ -30,5 +31,6 @@ Her success isn't necessarily illegal, but legislation keeps getting written in 
 ## Relationships
 - [[Lyra]]: colleague and industrial associate, in a relationship still to be defined.
 - [[Zero]]: traded redstone designs with her.
+- [[Voss]]: close friend and collaborator. The one person he trusts.
 > [!warning] Continuity
 > Early drafts made Cyn violate passive-mob rights. The revised version keeps that and makes her Lyra's industrial associate, **not the cartel's leader**. Whether she reaches Alta (with Storm) is open.

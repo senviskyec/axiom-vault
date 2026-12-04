@@ -1,6 +1,6 @@
 ---
 type: act
-id: "033"
+id: "035"
 wave: 10
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Cataclysm Response Act
 ---
 
-# Act 033 — Cataclysm Response Act
+# Act 035 — Cataclysm Response Act
 
 **World Alteration:** [[Wave 10 - The Cataclysm]]
 

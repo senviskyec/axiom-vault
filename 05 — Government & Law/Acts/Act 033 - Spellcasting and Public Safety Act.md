@@ -1,6 +1,6 @@
 ---
 type: act
-id: "031"
+id: "033"
 wave: "09"
 status: Draft
 introduced:
@@ -12,7 +12,7 @@ aliases:
   - Spellcasting and Public Safety Act
 ---
 
-# Act 031 — Spellcasting and Public Safety Act
+# Act 033 — Spellcasting and Public Safety Act
 
 **World Alteration:** [[Wave 09 - The Arcane Awakening]]
 

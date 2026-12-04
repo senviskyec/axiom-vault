@@ -40,7 +40,7 @@ Unity's animal welfare laws, civilian protections and commitment to diplomacy ar
 By the time Alta is founded, the question is no longer who has the most resources. It is **whether Unity has the legitimate authority to govern a civilization that never agreed to be governed by it.**
 
 ## Members
-[[Toasters]] (until destroyed) · [[Dominion]] · [[New Toasters]]. **Not a member:** [[Alta]], [[The Liminal Cartel]], [[The Amber Crown]], [[The Umbral Synod]].
+[[Toasters]] (until destroyed) · [[Dominion]] · [[New Toasters]]. **Not a member:** [[Alta]], [[The Liminal Cartel]], [[The Amber Crown]], [[The Umbral Synod]], [[The Sugarcourt]], [[The Abyssal Colony]].
 
 Unity claims the Arcane Spaces under [[Reform I - Arcane Jurisdiction]], but two sovereign nations live there and both refused its mediation in [[The Seam War]].
 

@@ -36,5 +36,12 @@ Smaller historical events to fill the gaps, so every major conflict isn't immedi
 - **Styx and the Arcane Awakening (Wave 09)**: magic arrives on the surface, and the Synod's doctrine is suddenly a lot less exclusive.
 - **The Seam reopens**: something comes through the neutral zone that neither side sent.
 
+## Candy Cavity and the Atomic Age
+- **Who owns the Nadir?** The Sugarcourt's joint-clearing claim goes to court ([[The Sugar Charter]]).
+- **The licowitches return** from below the Nadir.
+- **Unity tries to enforce the Atomic Acts** against the Radrock Laboratory.
+- **The Hullbreaker Shipyard**: Alta pushes into the Abyssal Chasm, and Nyra (and Bubbles) push back.
+- **Nectar's festival diplomacy**: a summit at the Caramel Palace with every cave nation present.
+
 ## Alta-era arcs
 See [[Lore Books]].

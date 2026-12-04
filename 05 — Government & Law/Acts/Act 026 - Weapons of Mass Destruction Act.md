@@ -2,9 +2,9 @@
 type: act
 id: "026"
 wave: "07"
-status: Draft
+status: Passed
 introduced:
-ratified:
+ratified: 2026-03
 sponsor:
 jurisdiction: "[[Unity]]"
 canon: draft
@@ -24,6 +24,9 @@ Restricts weapons capable of extraordinary destruction.
 - Manufacture and deployment are subject to international regulation.
 - Deliberate attacks on civilian populations stay prohibited.
 - Military research into extraordinarily destructive technology requires authorization.
+
+## History
+Drafted after Wave 07 but stalled in debate, until [[The Toxic Flash]]. Passed in March 2026 as one of [[The Atomic Acts]], alongside [[Act 027 - Nuclear Test Ban Act]] and [[Act 028 - Fissile Materials Control Act]]. Unity strongly suspects Alta holds weapons in breach of it ([[The Quiet Arsenal]]), but Alta isn't a member.
 
 ## Voting Record
 - In favor: TBD

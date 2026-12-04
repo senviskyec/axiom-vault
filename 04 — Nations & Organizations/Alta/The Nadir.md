@@ -13,6 +13,9 @@ The foundation of [[Alta]], literally and figuratively. An entirely underground 
 
 A huge engineered cavern full of factories, freight railways, workshops, power plants, warehouses, research facilities, worker housing and dense commercial streets, all linked by rail lines, tunnels, freight corridors and utilities. Raw Arcane materials are processed here and shipped up to [[The Zenith]] or elsewhere. Most of Alta's energy, machinery, construction materials and logistics come from the Nadir. It is the interconnected system that keeps the city running.
 
+## Origin
+The Nadir is the reclaimed **Sour Reaches**, the deepest caverns of the [[Candy Cavity]], cleared of licowitches in [[The Sour Reaches Campaign]] (2025). Under [[The Sugar Charter]]'s joint-clearing clause, [[The Sugarcourt]] still claims a share of the land it stands on.
+
 ## Social position
 The Nadir sits at the bottom of Alta's social hierarchy. Its association with dangerous work, heavy industry, pollution and the side effects of Arcane exploitation leads many Zenith residents to see it as an undesirable place to live and to judge its people by their job or address. It has a reputation as a slum.
 

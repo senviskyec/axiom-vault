@@ -507,6 +507,61 @@
    "y": 440,
    "width": 260,
    "height": 80
+  },
+  {
+   "id": "gat",
+   "type": "group",
+   "label": "The Atomic Age",
+   "x": 4400,
+   "y": -20,
+   "width": 300,
+   "height": 580,
+   "color": "4"
+  },
+  {
+   "id": "at0",
+   "type": "file",
+   "file": "02 — History/The Atomic Age/The Radrock Laboratory.md",
+   "x": 4420,
+   "y": 40,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "at1",
+   "type": "file",
+   "file": "02 — History/The Atomic Age/The Toxic Flash.md",
+   "x": 4420,
+   "y": 140,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "at2",
+   "type": "file",
+   "file": "02 — History/The Atomic Age/The Poisoned Current.md",
+   "x": 4420,
+   "y": 240,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "at3",
+   "type": "file",
+   "file": "02 — History/The Atomic Age/The Atomic Acts.md",
+   "x": 4420,
+   "y": 340,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "at4",
+   "type": "file",
+   "file": "02 — History/The Atomic Age/The Quiet Arsenal.md",
+   "x": 4420,
+   "y": 440,
+   "width": 260,
+   "height": 80
   }
  ],
  "edges": [
@@ -787,6 +842,34 @@
    "id": "swe4",
    "fromNode": "sw3",
    "toNode": "sw4",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "ate1",
+   "fromNode": "at0",
+   "toNode": "at1",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "ate2",
+   "fromNode": "at1",
+   "toNode": "at2",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "ate3",
+   "fromNode": "at2",
+   "toNode": "at3",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "ate4",
+   "fromNode": "at3",
+   "toNode": "at4",
    "fromSide": "bottom",
    "toSide": "top"
   }

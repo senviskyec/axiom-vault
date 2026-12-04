@@ -26,6 +26,15 @@ Each major civilization represents a fundamentally different approach to governa
 | Diplomacy | Protective isolationism; formal treaties | Opportunistic; private deals |
 | Primary weakness | Distrust of every outsider | Forces it cannot control (the Forsaken) |
 
+| | [[The Sugarcourt]] | [[The Abyssal Colony]] |
+| --- | --- | --- |
+| Political philosophy | Festive monarchy | Closed chieftainship |
+| Primary objective | Prosperity, trade, culture | Protection and independence |
+| Diplomacy | Friendly with nearly everyone | Hostile to nearly everyone |
+| Primary weakness | Depends on Alta's goodwill | Isolation; few allies |
+
+And one person with no nation at all: [[Voss]], who wants freedom from every government and has the bomb to back it up.
+
 One safeguards the ancient world; the other believes the world should become something else. They are rivals, not natural enemies, and both despise foreign interference, so they sometimes cooperate against it.
 
 - Unity's laws are genuinely reasonable, but regulating ever more complex technology becomes impractical.

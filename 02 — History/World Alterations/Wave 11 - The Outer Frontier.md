@@ -20,9 +20,9 @@ The End expands into a much more developed environment, opening exploration, set
 - [[Reform VIII - Dimensional Sovereignty]]
 
 ## Acts and Legislation
-- [[Act 036 - End Development Act]]
-- [[Act 037 - Dimensional Transportation Act]]
-- [[Act 038 - Outer Frontier Preservation Act]]
+- [[Act 038 - End Development Act]]
+- [[Act 039 - Dimensional Transportation Act]]
+- [[Act 040 - Outer Frontier Preservation Act]]
 
 ## Associated Story Arcs
 - *Not yet written; see [[Future Arcs]].*

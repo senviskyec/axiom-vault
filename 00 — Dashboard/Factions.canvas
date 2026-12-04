@@ -187,6 +187,53 @@
    "y": 950,
    "width": 260,
    "height": 80
+  },
+  {
+   "id": "sugar",
+   "type": "file",
+   "file": "04 — Nations & Organizations/The Sugarcourt/The Sugarcourt.md",
+   "x": 900,
+   "y": 1100,
+   "width": 260,
+   "height": 80,
+   "color": "3"
+  },
+  {
+   "id": "abyss",
+   "type": "file",
+   "file": "04 — Nations & Organizations/The Abyssal Colony/The Abyssal Colony.md",
+   "x": 1300,
+   "y": 1250,
+   "width": 260,
+   "height": 80,
+   "color": "5"
+  },
+  {
+   "id": "nectar",
+   "type": "file",
+   "file": "03 — Characters/Nectar.md",
+   "x": 900,
+   "y": 1300,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "nyra",
+   "type": "file",
+   "file": "03 — Characters/Nyra.md",
+   "x": 1700,
+   "y": 1250,
+   "width": 260,
+   "height": 80
+  },
+  {
+   "id": "voss",
+   "type": "file",
+   "file": "03 — Characters/Voss.md",
+   "x": 1300,
+   "y": 450,
+   "width": 260,
+   "height": 80
   }
  ],
  "edges": [
@@ -395,6 +442,62 @@
    "fromSide": "top",
    "toSide": "right",
    "label": "rejects jurisdiction"
+  },
+  {
+   "id": "t1",
+   "fromNode": "nectar",
+   "toNode": "sugar",
+   "fromSide": "top",
+   "toSide": "bottom",
+   "label": "Queen"
+  },
+  {
+   "id": "t2",
+   "fromNode": "nyra",
+   "toNode": "abyss",
+   "fromSide": "left",
+   "toSide": "right",
+   "label": "leader"
+  },
+  {
+   "id": "t3",
+   "fromNode": "alta",
+   "toNode": "sugar",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "Sugar Charter"
+  },
+  {
+   "id": "t4",
+   "fromNode": "sugar",
+   "toNode": "abyss",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "trusted trade"
+  },
+  {
+   "id": "t5",
+   "fromNode": "voss",
+   "toNode": "alta",
+   "fromSide": "bottom",
+   "toSide": "right",
+   "label": "Quiet Arsenal"
+  },
+  {
+   "id": "t6",
+   "fromNode": "cyn",
+   "toNode": "voss",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "close"
+  },
+  {
+   "id": "t7",
+   "fromNode": "voss",
+   "toNode": "abyss",
+   "fromSide": "right",
+   "toSide": "top",
+   "label": "Poisoned Current"
   }
  ]
 }
